@@ -1,6 +1,10 @@
 # Objective
 Develop a Python-based calculator program capable of performing addition and subtraction of decimal numbers with robust error handling, logging, and proper documentation.
 
+<video width="320" height="240" controls>
+  <source src="video.mov" type="video/mp4">
+</video>
+
 ## Functional Requirements
 
 ### 1. Operations:
